@@ -1,0 +1,12 @@
+[package]
+name = "gymie"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+axum = "0.8.9"
+chrono = "0.4.45"
+clap = { version = "4.6.10", features = ["derive"] }
+serde = { version = "1.0.228", features = ["derive"] }
+tokio = { version = "1.54.1", features = ["full"] }
+toml = "1.2.3"
